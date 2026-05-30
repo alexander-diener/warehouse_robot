@@ -4,6 +4,10 @@ A small ROS2 project demonstrating basic autonomous navigation behavior for a si
 
 The robot subscribes to LaserScan data, detects obstacles in front of it, and publishes velocity commands to avoid collisions.
 
+## Demo
+
+![Gazebo warehouse robot simulation](docs/images/gazebo_simulation.png)
+
 ## Project Goal
 
 This project is a learning and portfolio project for autonomous mobile robotics and industrial automation.
